@@ -1,0 +1,27 @@
+.screen { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 12px; background: #1e1e20; font-family: Inter, system-ui, sans-serif; box-sizing: border-box; }
+.card { width: 100%; max-width: 444px; box-sizing: border-box; background: #fff; color: #0f1b33; border-radius: 12px; border-top: 4px solid #2f5bff; padding: 28px 32px; }
+.card * { box-sizing: border-box; }
+.head { text-align: center; }
+.logo { display: inline-block; padding: 10px 16px; border-radius: 8px; background: #eef2ff; color: #2f5bff; font-weight: 800; letter-spacing: 2px; }
+.badge { display: table; margin: 14px auto; padding: 4px 12px; border-radius: 20px; background: #e3ebff; font-size: 11px; color: #475069; }
+.title { font-size: 21px; margin: 0 0 8px; }
+.sub { font-size: 14px; color: #475069; margin: 0 0 20px; }
+.field { display: block; margin-bottom: 16px; font-size: 13px; font-weight: 600; }
+.input { display: block; width: 100%; margin-top: 8px; padding: 12px; border: 1px solid #e3e8f4; border-radius: 8px; font-size: 14px; color: #0f1b33; background: #fff; }
+.input[aria-invalid="true"] { border-color: #c62828; }
+.error { display: block; margin-top: 6px; color: #b42318; font-size: 12px; font-weight: 400; }
+.row { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; margin-bottom: 18px; }
+.link { color: #2f5bff; font-weight: 600; text-decoration: none; }
+.disabledLink { border: 0; padding: 0; background: transparent; font: inherit; opacity: .55; cursor: not-allowed; }
+.primary { width: 100%; padding: 13px; border: 0; border-radius: 8px; background: #2f5bff; color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; }
+.or { text-align: center; font-size: 12px; color: #6b7287; margin: 20px 0 14px; }
+.sso { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sso button { padding: 10px; border: 0; border-radius: 8px; background: #eef2ff; color: #0f1b33; font-weight: 600; cursor: pointer; }
+.sso button:disabled { opacity: .55; cursor: not-allowed; }
+.foot { text-align: center; font-size: 13px; margin: 20px 0 0; border-top: 1px solid #e3e8f4; padding-top: 16px; }
+.message { text-align: center; font-size: 13px; color: #00695c; }
+
+@media (max-width: 480px) {
+  .card { padding: 24px 20px; }
+  .row { flex-wrap: wrap; }
+}
